@@ -43,7 +43,7 @@ serde = { version = "1.0", default-features = false, features = ["derive", "std"
 # which std's derives would add.
 derive-where = { version = "1.7", default-features = false }
 # Iterator adaptors std lacks: merging sorted quadratic terms, joined `Display` of class sets.
-itertools = { version = "0.15", default-features = false, features = ["use_std"] }
+itertools = { version = "0.16", default-features = false, features = ["use_std"] }
 # The Cholesky factorization behind the convexity check of a quadratic objective: a dense factorization whose
 # failure on a non-positive pivot is the test, which is error-prone numerics best left to an established crate.
 # `std` gives it floating-point square roots without `libm`; its macros are not used.
@@ -72,7 +72,7 @@ proptest = { version = "1.12", default-features = false, features = ["std"] }
 # Dev-only. Exact rational arithmetic for the reference solver, so it shares no floating-point reasoning with the
 # solver under test.
 num-rational = { version = "0.4", default-features = false, features = ["num-bigint-std", "std"] }
-num-bigint = { version = "0.4", default-features = false, features = ["std"] }
+num-bigint = { version = "0.5", default-features = false, features = ["std"] }
 # Dev-only. `Zero`, `One` and `Signed` over the reference solver's rationals.
 num-traits = { version = "0.2", default-features = false, features = ["std"] }
 # Dev-only. Ctrl-C handling in the warehouse example, which std does not offer portably.
